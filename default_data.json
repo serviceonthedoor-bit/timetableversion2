@@ -809,7 +809,7 @@
       "locked": false
     },
     {
-      "teacher": "Mrs Kiran Patel",
+      "teacher": "Mr Devendra Gour",
       "subject": "Library",
       "klass": "9th-B",
       "period": 7,
@@ -1614,7 +1614,7 @@
       "locked": false
     },
     {
-      "teacher": "Mrs Kiran Patel",
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "period": 3,
@@ -1629,7 +1629,7 @@
       "locked": false
     },
     {
-      "teacher": "Mrs Kiran Patel",
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography PR",
       "klass": "11th-A",
       "period": 7,
@@ -1646,7 +1646,7 @@
       "locked": false
     },
     {
-      "teacher": "Mrs Kiran Patel",
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "period": 7,
@@ -1663,7 +1663,7 @@
       "locked": false
     },
     {
-      "teacher": "Mrs Kiran Patel",
+      "teacher": "Mr Devendra Gour",
       "subject": "Political Science",
       "klass": "11th-A",
       "period": 4,
@@ -2143,7 +2143,7 @@
       "locked": false
     },
     {
-      "teacher": "Mrs Kiran Patel",
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "12th-A",
       "period": 5,
@@ -2608,8 +2608,8 @@
       "period": 3,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|11th-A|Monday|3": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|11th-A|Monday|3": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "day": "Monday",
@@ -2720,8 +2720,8 @@
       "period": 4,
       "locked": true
     },
-    "Mrs Kiran Patel|Political Science|11th-A|Monday|4": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Political Science|11th-A|Monday|4": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Political Science",
       "klass": "11th-A",
       "day": "Monday",
@@ -2904,8 +2904,8 @@
       "period": 5,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|12th-A|Monday|5": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|12th-A|Monday|5": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "12th-A",
       "day": "Monday",
@@ -3456,8 +3456,8 @@
       "period": 3,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|11th-A|Tuesday|3": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|11th-A|Tuesday|3": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "day": "Tuesday",
@@ -3568,8 +3568,8 @@
       "period": 4,
       "locked": true
     },
-    "Mrs Kiran Patel|Political Science|11th-A|Tuesday|4": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Political Science|11th-A|Tuesday|4": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Political Science",
       "klass": "11th-A",
       "day": "Tuesday",
@@ -3752,8 +3752,8 @@
       "period": 5,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|12th-A|Tuesday|5": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|12th-A|Tuesday|5": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "12th-A",
       "day": "Tuesday",
@@ -4312,8 +4312,8 @@
       "period": 3,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|11th-A|Wednesday|3": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|11th-A|Wednesday|3": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "day": "Wednesday",
@@ -4424,8 +4424,8 @@
       "period": 4,
       "locked": true
     },
-    "Mrs Kiran Patel|Political Science|11th-A|Wednesday|4": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Political Science|11th-A|Wednesday|4": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Political Science",
       "klass": "11th-A",
       "day": "Wednesday",
@@ -4608,8 +4608,8 @@
       "period": 5,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|12th-A|Wednesday|5": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|12th-A|Wednesday|5": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "12th-A",
       "day": "Wednesday",
@@ -4808,8 +4808,8 @@
       "period": 7,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography PR|11th-A|Wednesday|7": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography PR|11th-A|Wednesday|7": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography PR",
       "klass": "11th-A",
       "day": "Wednesday",
@@ -5160,8 +5160,8 @@
       "period": 3,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|11th-A|Thursday|3": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|11th-A|Thursday|3": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "day": "Thursday",
@@ -5272,8 +5272,8 @@
       "period": 4,
       "locked": true
     },
-    "Mrs Kiran Patel|Political Science|11th-A|Thursday|4": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Political Science|11th-A|Thursday|4": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Political Science",
       "klass": "11th-A",
       "day": "Thursday",
@@ -5456,8 +5456,8 @@
       "period": 5,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|12th-A|Thursday|5": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|12th-A|Thursday|5": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "12th-A",
       "day": "Thursday",
@@ -5632,8 +5632,8 @@
       "period": 7,
       "locked": true
     },
-    "Mrs Kiran Patel|Library|9th-B|Thursday|7": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Library|9th-B|Thursday|7": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Library",
       "klass": "9th-B",
       "day": "Thursday",
@@ -6008,8 +6008,8 @@
       "period": 3,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|11th-A|Friday|3": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|11th-A|Friday|3": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "day": "Friday",
@@ -6120,8 +6120,8 @@
       "period": 4,
       "locked": true
     },
-    "Mrs Kiran Patel|Political Science|11th-A|Friday|4": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Political Science|11th-A|Friday|4": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Political Science",
       "klass": "11th-A",
       "day": "Friday",
@@ -6304,8 +6304,8 @@
       "period": 5,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|12th-A|Friday|5": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|12th-A|Friday|5": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "12th-A",
       "day": "Friday",
@@ -6504,8 +6504,8 @@
       "period": 7,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|11th-A|Friday|7": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|11th-A|Friday|7": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "day": "Friday",
@@ -6856,8 +6856,8 @@
       "period": 3,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|11th-A|Saturday|3": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|11th-A|Saturday|3": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "11th-A",
       "day": "Saturday",
@@ -6968,8 +6968,8 @@
       "period": 4,
       "locked": true
     },
-    "Mrs Kiran Patel|Political Science|11th-A|Saturday|4": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Political Science|11th-A|Saturday|4": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Political Science",
       "klass": "11th-A",
       "day": "Saturday",
@@ -7152,8 +7152,8 @@
       "period": 5,
       "locked": true
     },
-    "Mrs Kiran Patel|Geography|12th-A|Saturday|5": {
-      "teacher": "Mrs Kiran Patel",
+    "Mr Devendra Gour|Geography|12th-A|Saturday|5": {
+      "teacher": "Mr Devendra Gour",
       "subject": "Geography",
       "klass": "12th-A",
       "day": "Saturday",
@@ -7461,7 +7461,7 @@
       "Mrs Seema Chimaniya",
       "Miss Sakshi Choure",
       "Miss Priyanka Meena",
-      "Mrs Kiran Patel",
+      "Mr Devendra Gour",
       "Mr Balmukund Chourey",
       "Miss Sweta Raj"
     ],
