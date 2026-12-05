@@ -1664,7 +1664,7 @@
     },
     {
       "teacher": "Mr Devendra Gour",
-      "subject": "Political Science",
+      "subject": "Geography",
       "klass": "11th-A",
       "period": 4,
       "day": null,
@@ -2720,9 +2720,9 @@
       "period": 4,
       "locked": true
     },
-    "Mr Devendra Gour|Political Science|11th-A|Monday|4": {
+    "Mr Devendra Gour|Geography|11th-A|Monday|4": {
       "teacher": "Mr Devendra Gour",
-      "subject": "Political Science",
+      "subject": "Geography",
       "klass": "11th-A",
       "day": "Monday",
       "period": 4,
@@ -3568,9 +3568,9 @@
       "period": 4,
       "locked": true
     },
-    "Mr Devendra Gour|Political Science|11th-A|Tuesday|4": {
+    "Mr Devendra Gour|Geography|11th-A|Tuesday|4": {
       "teacher": "Mr Devendra Gour",
-      "subject": "Political Science",
+      "subject": "Geography",
       "klass": "11th-A",
       "day": "Tuesday",
       "period": 4,
@@ -4424,9 +4424,9 @@
       "period": 4,
       "locked": true
     },
-    "Mr Devendra Gour|Political Science|11th-A|Wednesday|4": {
+    "Mr Devendra Gour|Geography|11th-A|Wednesday|4": {
       "teacher": "Mr Devendra Gour",
-      "subject": "Political Science",
+      "subject": "Geography",
       "klass": "11th-A",
       "day": "Wednesday",
       "period": 4,
@@ -5272,9 +5272,9 @@
       "period": 4,
       "locked": true
     },
-    "Mr Devendra Gour|Political Science|11th-A|Thursday|4": {
+    "Mr Devendra Gour|Geography|11th-A|Thursday|4": {
       "teacher": "Mr Devendra Gour",
-      "subject": "Political Science",
+      "subject": "Geography",
       "klass": "11th-A",
       "day": "Thursday",
       "period": 4,
@@ -6120,9 +6120,9 @@
       "period": 4,
       "locked": true
     },
-    "Mr Devendra Gour|Political Science|11th-A|Friday|4": {
+    "Mr Devendra Gour|Geography|11th-A|Friday|4": {
       "teacher": "Mr Devendra Gour",
-      "subject": "Political Science",
+      "subject": "Geography",
       "klass": "11th-A",
       "day": "Friday",
       "period": 4,
@@ -6968,9 +6968,9 @@
       "period": 4,
       "locked": true
     },
-    "Mr Devendra Gour|Political Science|11th-A|Saturday|4": {
+    "Mr Devendra Gour|Geography|11th-A|Saturday|4": {
       "teacher": "Mr Devendra Gour",
-      "subject": "Political Science",
+      "subject": "Geography",
       "klass": "11th-A",
       "day": "Saturday",
       "period": 4,
